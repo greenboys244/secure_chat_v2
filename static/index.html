@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SecureChat</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <section id="auth">
+    <h1>🔒 SecureChat</h1>
+    <p class="muted">End-to-end encrypted messages</p>
+    <form id="authForm">
+      <input id="username" placeholder="Username" autocomplete="username" required>
+      <input id="password" type="password" placeholder="Password (8+ characters)" autocomplete="current-password" required>
+      <button type="submit" value="login">Log in</button>
+      <button type="submit" value="register" class="secondary">Create account</button>
+    </form>
+    <p id="authStatus" class="status"></p>
+  </section>
+
+  <section id="contacts" hidden>
+    <header><strong id="me"></strong><button id="logout">Log out</button></header>
+    <ul id="userList"></ul>
+    <p class="muted">Choose a contact to start chatting.</p>
+  </section>
+
+  <section id="chat" hidden>
+    <header><button id="back">←</button><strong id="peer"></strong><span id="level"></span></header>
+    <div id="safety" class="muted"></div>
+    <div id="messages"></div>
+    <p id="chatStatus" class="status"></p>
+    <form id="sendForm">
+      <input id="text" placeholder="Message" maxlength="1000" autocomplete="off">
+      <button id="sendButton">Send</button>
+    </form>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

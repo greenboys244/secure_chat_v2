@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+/data/*.db
+/data/*.pem
+/data/*.key
+
+/mobile/.env
+/mobile/.claude/
